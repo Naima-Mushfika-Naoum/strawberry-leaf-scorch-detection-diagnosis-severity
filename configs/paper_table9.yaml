@@ -1,0 +1,8 @@
+# Voting weights exactly as printed in the paper's Table 9.
+voting_mode: weighted
+weights:
+  greenness: 94.14
+  infection: 94.81
+  spot_density: 94.44
+  spot_distribution: 84.12
+  texture: 96.14

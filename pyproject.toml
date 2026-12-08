@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leafscorch"
+version = "1.0.0"
+description = "Interpretable strawberry leaf scorch detection, symptom diagnosis and severity prediction (IJCIS 2026)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Naima Mushfika"}, {name = "Emad Sami Jaha"}]
+dependencies = [
+  "numpy>=1.23",
+  "opencv-python-headless>=4.7",
+  "scikit-image>=0.19",
+  "scikit-learn>=1.2",
+  "pandas>=1.5",
+  "joblib>=1.2",
+  "matplotlib>=3.6",
+  "pyyaml>=6.0",
+  "tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+models = ["tensorflow>=2.13"]
+demo = ["gradio>=4.0", "rembg>=2.0.50"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

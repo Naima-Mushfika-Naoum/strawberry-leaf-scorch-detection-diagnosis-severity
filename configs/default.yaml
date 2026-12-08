@@ -1,0 +1,18 @@
+# Defaults used by the evaluation notebook that produced the paper's results.
+# Every key is optional; anything omitted falls back to src/leafscorch/config.py.
+
+voting_mode: weighted        # Eq. 33-34. Alternative: count_then_weight (notebook rule)
+
+weights:                     # per attribute, see docs/IMPLEMENTATION_NOTES.md item 3
+  greenness: 94.81301
+  infection: 94.13645
+  spot_density: 94.43714
+  spot_distribution: 84.11953
+  texture: 96.84270
+
+greenness_cuts: [40.0, 75.0]   # Eq. 17, % green
+infection_cuts: [25.0, 55.0]   # Eq. 18, % non-green
+density_cuts: [0.022, 0.17]    # Eq. 30
+detection_threshold: 0.5
+
+weights_dir: weights
